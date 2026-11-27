@@ -1,0 +1,10 @@
+{
+  "name": "meadow-and-feather",
+  "version": "1.0.0",
+  "description": "Real birds in real habitats: bird search, feeding tips and a calm bird watching game.",
+  "mcpServers": {
+    "meadow-and-feather": {
+      "httpUrl": "https://meadowandfeather.com/mcp"
+    }
+  }
+}
