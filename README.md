@@ -10,7 +10,8 @@ Meadow & Feather (https://meadowandfeather.com) is free to use. This is its publ
 
 - `search_birds`: Search real bird species, habitats and birding guides
 - `bird_feeding`: Which birds come to which feeder food
-- `bird_watching_game`: Free calm bird watching game and daily bird puzzles
+- `show_birds`: See and hear one to four birds side by side
+- `start_bird_quiz`: Bird quiz by real song or photo
 
 Every answer is a short summary with a link to the full page on Meadow & Feather.
 
